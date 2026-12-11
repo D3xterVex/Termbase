@@ -28,7 +28,7 @@ Kurulum
 
 Node.js (LTS) gereklidir.
 
-git clone https://github.com/KULLANICI_ADI/terim-sozlugum.git
+git clone https://github.com/D3xterVex/Termbase.git
 cd terim-sozlugum
 npm install
 npm run dev

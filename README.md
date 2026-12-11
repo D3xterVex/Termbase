@@ -1,16 +1,34 @@
-# React + Vite
+Terim Sözlüğüm
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Tercümanlar için kişisel terim sözlüğü uygulaması. Çeviri sırasında karşılaşılan terimler kaydedilir ve sonraki işlerde hızlıca bulunur.
 
-Currently, two official plugins are available:
+Canlı link: (yayınladıktan sonra eklenecek)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Ekran görüntüsü
 
-## React Compiler
+Özellikler
+Terim ekleme, düzenleme ve silme
+Kaynak terim ve çeviri içinde arama
+Alana ve dil çiftine göre filtreleme
+Verilerin tarayıcıda LocalStorage ile saklanması
+Kullanılan teknolojiler
+React (Vite)
+Tailwind CSS
+LocalStorage
+Kurulum
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Node.js (LTS) gereklidir.
 
-## Expanding the Oxlint configuration
+git clone https://github.com/KULLANICI_ADI/terim-sozlugum.git
+cd terim-sozlugum
+npm install
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+Yapay zeka kullanımı
+Bu projede yapay zeka asistanı olarak Claude kullanıldı.
+
+Planlama: proje fikri, ekran yapısı ve veri modeli
+Kurulum: Vite ve Tailwind CSS kurulum adımları
+Geliştirme: React bileşenleri, LocalStorage kaydı, arama ve filtreleme kodu
+Dokümantasyon: bu README taslağı

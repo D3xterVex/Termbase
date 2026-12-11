@@ -24,14 +24,17 @@ Kullanılan teknolojiler
 React (Vite)
 Tailwind CSS
 LocalStorage
-Kurulum
+
+## Kurulum
 
 Node.js (LTS) gereklidir.
 
+```bash
 git clone https://github.com/D3xterVex/Termbase.git
 cd terim-sozlugum
 npm install
 npm run dev
+```
 
 
 Yapay zeka kullanımı

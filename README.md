@@ -7,7 +7,7 @@ Canlı link: (yayınladıktan sonra eklenecek)
 Ekran görüntüsü
 ## Ekran görüntüleri
 
-![Ana ekran](terims.png)
+![Ana ekran](tesims.png)
 
 ![Terim ekleme](terim2.png)
 

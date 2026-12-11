@@ -2,7 +2,7 @@ Terim Sözlüğüm
 
 Tercümanlar için kişisel terim sözlüğü uygulaması. Çeviri sırasında karşılaşılan terimler kaydedilir ve sonraki işlerde hızlıca bulunur.
 
-Canlı link: (yayınladıktan sonra eklenecek)
+[Canlı link](https://termbase-f1li.netlify.app/)
 
 Ekran görüntüsü
 ## Ekran görüntüleri

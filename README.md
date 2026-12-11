@@ -5,6 +5,15 @@ Tercümanlar için kişisel terim sözlüğü uygulaması. Çeviri sırasında k
 Canlı link: (yayınladıktan sonra eklenecek)
 
 Ekran görüntüsü
+## Ekran görüntüleri
+
+![Ana ekran](terims.png)
+
+![Terim ekleme](terim2.png)
+
+![Terim düzenleme](terim3.png)
+
+![Terim düzenleme](terim4.png)
 
 Özellikler
 Terim ekleme, düzenleme ve silme
